@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dutch with Anke – Aprende neerlandés hablándolo</title>
+<meta name="description" content="Clases online de conversación en neerlandés para expats con Anke, profesora flamenca titulada de neerlandés como segunda lengua. De entender neerlandés a hablarlo. Reserva una clase de prueba gratuita de 25 minutos.">
+<meta property="og:title" content="Dutch with Anke">
+<meta property="og:description" content="Aprende neerlandés hablándolo. Desde la primera clase.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2b1d15">
+<link rel="preload" href="../fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Lettertypes: lokaal gehost (map ../fonts/) */
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url("../fonts/bricolage-grotesque-latin.woff2") format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-style:normal;font-weight:100 900;font-display:swap;src:url("../fonts/hanken-grotesk-latin.woff2") format("woff2")}
+@font-face{font-family:"Newsreader";font-style:italic;font-weight:500;font-display:swap;src:url("../fonts/newsreader-500-italic-latin.woff2") format("woff2")}
+:root{
+  --ink:#22180f;          /* tekstkleur */
+  --accent:#b4462a;       /* terracotta: banners en achtergronden */
+  --cream:#f1e7d6;        /* zand: afwisselende achtergrond */
+  --accent-dark:#93361e;  /* diep terracotta: kleine accenten en tekst */
+  --accent-darker:#7a2c18;
+  --saffron:#f3c03a;      /* saffraan: de actieknoppen */
+  --saffron-hover:#e5ad1c;
+  --brown:#2b1d15;        /* diep bruin: kopbalk en donkere banden */
+  --limestone:#faf5ec;    /* pagina-achtergrond */
+  --muted:#5e4d3e;
+  --soft:#f6dfd3;
+  --paper:#ffffff;
+  --line:#dccdb6;
+  --field-line:#9a8670;  /* randen van invulvelden: minstens 3:1 */
+  --check:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10.5l4 4 8-9' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.8l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.7l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z'/%3E%3C/svg%3E");
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-color:var(--accent) var(--cream)}
+::selection{background:var(--saffron);color:var(--ink)}
+input,textarea{caret-color:var(--accent-dark)}
+body{margin:0;font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--ink);background:var(--limestone);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;font-weight:800;letter-spacing:-.025em;line-height:1.08;margin:0 0 .5em}
+h3{font-weight:700;letter-spacing:-.015em}
+h1{font-size:clamp(2.2rem,5.5vw,3.5rem)}
+h2{font-size:clamp(1.7rem,3.5vw,2.4rem)}
+h3{font-size:1.25rem}
+p{margin:0 0 1em}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.tint{background:var(--cream)}
+header{position:sticky;top:0;z-index:10;background:var(--brown);color:#fff6ea;border-bottom:1px solid rgba(255,246,234,.08)}
+header a:focus-visible{outline-color:#fff6ea}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(1.3rem,1.9vw,1.6rem);letter-spacing:-.03em;text-decoration:none}
+.logo span{color:var(--saffron)}
+.nav-links{display:flex;gap:22px;align-items:center;font-size:.95rem}
+.nav-links a{text-decoration:none;color:#cdbfae}
+.nav-links a:hover{color:#fff6ea}
+.nav-links a.cta{background:var(--saffron);color:var(--ink);font-weight:700;padding:8px 18px;border-radius:999px}
+.nav-links a.cta:hover{background:var(--saffron-hover);color:var(--ink)}
+.menu-btn{display:none;align-items:center;justify-content:center;width:44px;height:44px;margin-right:-8px;padding:0;background:none;border:0;border-radius:10px;color:#fff6ea;cursor:pointer}
+.menu-btn:hover{background:rgba(255,246,234,.08)}
+.menu-btn:focus-visible{outline:2px solid #fff6ea;outline-offset:2px}
+.menu-btn .bars{position:relative;width:22px;height:2px;background:currentColor;border-radius:2px;transition:background .2s}
+.menu-btn .bars::before,.menu-btn .bars::after{content:"";position:absolute;left:0;width:22px;height:2px;background:currentColor;border-radius:2px;transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+.menu-btn .bars::before{transform:translateY(-7px)}
+.menu-btn .bars::after{transform:translateY(7px)}
+.menu-btn[aria-expanded="true"] .bars{background:transparent}
+.menu-btn[aria-expanded="true"] .bars::before{transform:rotate(45deg)}
+.menu-btn[aria-expanded="true"] .bars::after{transform:rotate(-45deg)}
+.m-menu{border-top:1px solid rgba(255,246,234,.1);background:var(--brown)}
+.m-menu[hidden]{display:none}
+.m-menu nav{display:flex;flex-direction:column;padding:8px 20px 20px;max-width:1040px;margin:0 auto}
+.m-menu a{display:block;padding:14px 0;border-bottom:1px solid rgba(255,246,234,.1);color:#fff6ea;text-decoration:none;font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:-.01em}
+.m-menu a:nth-last-child(2){border-bottom:0}
+.m-menu a:hover{color:var(--saffron)}
+.m-menu{overflow:hidden}
+.logo{white-space:nowrap}
+.nav-links a.cta{white-space:nowrap}
+.m-menu a.m-cta{display:none}
+@media(max-width:360px){.nav-links a.cta{display:none}.m-menu a.m-cta{display:block;margin-top:12px;padding:14px 20px;border:0;border-radius:999px;background:var(--saffron);color:var(--ink);text-align:center;font-size:1.05rem}.m-menu a.m-cta:hover{background:var(--saffron-hover);color:var(--ink)}}
+@media(max-width:420px){.nav{gap:10px}.nav-links{gap:6px}.nav-links a.cta{padding:7px 13px;font-size:.88rem}.logo{font-size:1.2rem}}
+@media(prefers-reduced-motion:reduce){.menu-btn .bars::before,.menu-btn .bars::after{transition:none}}
+@media(max-width:900px){.nav-links a.hide-sm{display:none}.menu-btn{display:inline-flex}.nav-links{gap:12px}}
+@media(min-width:901px){.m-menu{display:none}}
+/* Taalkeuze */
+.lang{position:relative}
+details.lang{background:none;border:0;border-radius:0;padding:0;margin:0}
+.lang summary::after{content:none}
+.lang summary{display:flex;align-items:center;gap:5px;min-height:36px;padding:0 10px 0 14px;list-style:none;cursor:pointer;color:#fff6ea;font-weight:700;font-size:.9rem;letter-spacing:.04em;border:1px solid rgba(255,246,234,.35);border-radius:999px;background:rgba(255,246,234,.08);transition:background .2s,border-color .2s}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary:hover,.lang[open] summary{background:rgba(255,246,234,.16);border-color:rgba(255,246,234,.6)}
+.lang summary:focus-visible{outline:2px solid #fff6ea;outline-offset:2px}
+.lang .chev{width:14px;height:14px;transition:transform .2s}
+.lang[open] .chev{transform:rotate(180deg)}
+.lang-menu{position:absolute;right:-6px;top:calc(100% + 6px);z-index:20;min-width:160px;padding:6px;background:var(--paper);border-radius:12px;box-shadow:0 14px 34px rgba(43,29,21,.28)}
+.nav-links .lang-menu a{display:block;padding:10px 14px;border-radius:8px;color:var(--ink);font-weight:600}
+.nav-links .lang-menu a:hover{background:var(--cream);color:var(--ink)}
+.nav-links .lang-menu a[aria-current]{color:var(--accent)}
+.nav-links .lang-menu a[aria-current]::after{content:"✓";margin-left:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.m-lang{display:flex;gap:8px;padding:0 20px 22px;max-width:1040px;margin:0 auto}
+.m-menu .m-lang a{display:inline-flex;align-items:center;justify-content:center;min-width:56px;min-height:44px;padding:0 14px;border:1px solid rgba(255,246,234,.25);border-radius:999px;font-family:"Hanken Grotesk",sans-serif;font-size:.95rem;font-weight:700;letter-spacing:.04em;color:#cdbfae}
+.m-menu .m-lang a:hover{color:#fff6ea;border-color:#fff6ea}
+.m-menu .m-lang a[aria-current]{background:#fff6ea;border-color:#fff6ea;color:var(--brown)}
+@media(max-width:900px){.nav-links .lang{display:none}}
+.btn{display:inline-block;background:var(--saffron);color:var(--ink);font-weight:700;text-decoration:none;padding:14px 26px;border-radius:999px;border:0;font-size:1rem;cursor:pointer;transition:background .15s,transform .15s;text-align:center}
+.btn:hover{background:var(--saffron-hover);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.cta-row .btn:not(.ghost){border:2px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.hero{padding:64px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.hero-text{color:var(--muted);max-width:56ch;margin-bottom:0}
+.hero-main{font-size:1.15rem}
+.hero-beginner{margin-top:1.4em}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:28px;background:var(--accent);overflow:hidden;display:grid;place-items:center}
+.portrait .mono{font-family:"Bricolage Grotesque",sans-serif;font-size:6rem;color:#fff}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.badges{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:28px}
+.badges > div{display:flex;flex-wrap:wrap;gap:10px}
+.badge{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;color:var(--muted)}
+.hero-grid .portrait{margin:0 14px 26px}
+.portrait:has(img){background:#fff}
+@media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr) minmax(200px,34%);gap:36px}}
+@media(max-width:640px){.hero{padding-top:30px}.hero-grid{grid-template-columns:1fr;gap:0}.hero-grid .portrait{order:-1;max-width:none;aspect-ratio:1/1;margin:0 26px 36px 30px}.hero-grid > div:first-child{position:relative;z-index:2}.hero h1{font-size:clamp(1.6rem,7.2vw,2rem);margin:-2.1em 0 .6em;padding-left:4px;line-height:1.28}.hero h1.is-split{padding-left:0;text-align:center}.hero h1.is-measuring{padding-right:.7em}.hero h1 .ln{display:block;width:fit-content;margin-left:auto;margin-right:auto;background:var(--accent);color:#fff6ea;padding:.06em .3em;border-radius:0;position:relative;transform:rotate(.75deg);transform-origin:center}.hero h1 .ln:nth-child(even){transform:rotate(-.75deg)}.hero h1 .ln + .ln{margin-top:-.1em}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.contact-grid{grid-template-columns:.9fr 1.1fr}
+@media(max-width:820px){.contact-grid{grid-template-columns:1fr}}
+.band{background:var(--brown);color:#fff6ea}
+.band h2{color:#fff6ea}
+.hl-saffron{color:var(--saffron)}
+#pakketten h2{margin-bottom:.2em}
+.band :focus-visible,.topbar :focus-visible{outline-color:#fff6ea}
+.band .sub{color:#cdbfae;max-width:56ch}
+.packages{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:32px}
+.pkg{background:var(--paper);color:var(--ink);border-radius:20px;padding:28px;display:flex;flex-direction:column;position:relative}
+.pkg.featured{outline:3px solid var(--accent)}
+.pkg .tag{position:absolute;top:-13px;left:24px;background:var(--accent-dark);color:#fff;font-size:.78rem;font-weight:700;padding:4px 12px;border-radius:999px}
+.price{font-family:"Bricolage Grotesque",sans-serif;font-size:2.4rem;font-weight:700;margin:6px 0 2px}
+.per{color:var(--muted);font-size:.9rem;margin-bottom:16px}
+.pkg ul{padding:0;margin:0 0 24px;list-style:none;flex:1}
+.pkg li{padding:6px 0 6px 26px;position:relative;color:var(--muted)}
+.pkg li::before{content:"";position:absolute;left:0;top:.55em;width:16px;height:16px;background:var(--accent-dark);-webkit-mask:var(--check) center/contain no-repeat;mask:var(--check) center/contain no-repeat}
+.ar{width:18px;height:18px;flex:none;vertical-align:-3px}
+.rev-feature{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-areas:"body pull" "who .";gap:14px 56px;align-items:start;margin:36px 0 0;padding:clamp(28px,4vw,48px);background:var(--paper);border:1px solid var(--line);border-radius:20px}
+.rev-body{display:contents}
+.rev-body > p{grid-area:body}
+.rev-feature .who{grid-area:who}
+.rev-pull{grid-area:pull;align-self:start;position:relative;margin:0;background:var(--accent);border-radius:32px;padding:clamp(24px,3vw,38px)}
+.rev-pull::after{content:"";position:absolute;left:14%;bottom:-24px;width:44px;height:26px;background:var(--accent);clip-path:polygon(40% 0,100% 0,0 100%)}
+.rev-pull p{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(1.35rem,2.3vw,1.85rem);line-height:1.15;letter-spacing:-.025em;color:#fff6ea;margin:0;text-wrap:balance}
+.rev-body p{margin:0;max-width:62ch}
+.rev-grid{columns:3 280px;column-gap:18px;margin-top:18px}
+.rev-grid .review{break-inside:avoid;margin:0 0 18px;display:block}
+.rev-grid .review p{font-size:.98rem;color:var(--ink);margin:0 0 12px}
+@media(max-width:820px){.rev-feature{grid-template-columns:1fr;grid-template-areas:"pull" "body" "who"}}
+@media(max-width:820px){.rev-pull{background:none;padding:0;border-radius:0;margin-bottom:6px}.rev-pull::after{content:"";position:static;display:block;width:60px;height:2px;margin-top:10px;background:var(--ink);border-radius:2px;clip-path:none}.rev-pull p{color:var(--ink);font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(1.55rem,3.5vw,1.85rem);line-height:1.15;letter-spacing:-.01em;text-wrap:balance}}
+.review{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin:0}
+.stars{width:100px;height:18px;margin-bottom:10px;background:var(--accent-dark);-webkit-mask:var(--star) 0 0/20px 18px repeat-x;mask:var(--star) 0 0/20px 18px repeat-x}
+.review .who,.rev-feature .who{display:flex;flex-direction:column;align-items:flex-start;gap:6px;font-weight:700;margin:0;font-size:.95rem}
+.who .stars{margin:0;flex:none}
+details{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+.on-white details{background:var(--cream);border-color:transparent}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:16px;height:16px;background:var(--accent-dark);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 3v14M3 10h14' stroke='black' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 3v14M3 10h14' stroke='black' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+details[open] summary::after{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 10h14' stroke='black' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 10h14' stroke='black' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E");transform:rotate(180deg)}
+details p{margin:10px 0 0;color:var(--muted)}
+details .rules{margin:10px 0 0;padding-left:20px;color:var(--muted)}
+details .rules li{margin:2px 0}
+form{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px}
+label{display:block;font-weight:700;font-size:.92rem;margin:0 0 6px}
+input,select,textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid var(--field-line);border-radius:10px;background:var(--cream);color:var(--ink);margin-bottom:16px}
+textarea{min-height:120px;resize:vertical}
+fieldset{border:0;padding:0;margin:0 0 16px;min-width:0}
+legend{font-weight:700;font-size:.92rem;margin:0 0 8px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;margin:0;font-weight:500}
+.chips input{position:absolute;opacity:0;width:1px;height:1px;margin:0;padding:0;border:0}
+.chips span{display:inline-block;padding:8px 14px;border:1px solid var(--field-line);border-radius:999px;background:var(--cream);cursor:pointer;font-size:.92rem;user-select:none}
+.chips input:checked + span{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chips input:focus-visible + span{outline:3px solid var(--ink);outline-offset:2px}
+.preview-label{font-weight:700;font-size:.92rem;margin:4px 0 6px}
+.preview{background:var(--cream);border:1px dashed var(--line);border-radius:12px;padding:14px 16px;margin:0 0 16px;font-size:.95rem;white-space:pre-line;color:var(--ink)}
+.wa-btn{display:block;width:100%}
+.wa-note{font-size:.85rem;color:var(--muted);margin:10px 0 0}
+.form-error{color:#a12b1a;font-weight:700;margin:10px 0 0}
+.form-error:empty{display:none}
+.field-error{color:#a12b1a;font-weight:700;font-size:.92rem;margin:-10px 0 16px}
+.field-error:empty{display:none}
+[aria-invalid="true"]{border-color:#a12b1a;box-shadow:0 0 0 1px #a12b1a}
+.direct{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.wa-after{margin:16px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--paper);font-size:.92rem}
+.wa-after p{margin:0 0 10px}
+.copy-btn{font:inherit;font-weight:700;color:var(--accent-dark);background:none;border:1px solid currentColor;border-radius:999px;padding:8px 16px;cursor:pointer}
+.copy-btn:hover{color:var(--accent-darker)}
+.copy-status{margin-left:10px;color:var(--muted)}
+.foot-links{display:flex;gap:18px;flex-wrap:wrap}
+.tel{white-space:nowrap}
+.ico{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em;margin-right:.45em}
+.badge{display:inline-flex;align-items:center}
+.badge .ico{color:currentColor;margin-right:.4em}
+.with-ico{display:flex;align-items:center}
+.band .with-ico .ico{color:currentColor}
+.direct li{display:flex;align-items:center;gap:10px}
+.direct .ico{width:22px;height:22px;margin:0;color:var(--accent-dark)}
+.wa-btn{display:flex;align-items:center;justify-content:center}
+.foot-links a{display:inline-flex;align-items:center}
+.herken{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);grid-template-areas:"head list" "close list";gap:0 72px;align-items:start}
+.herken h2{grid-area:head;margin:0;font-size:clamp(2rem,4.2vw,3rem);line-height:1.02}
+.recognize{grid-area:list;list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.recognize li{display:flex;gap:14px;align-items:flex-start;padding:22px 0;border-bottom:1px solid var(--line);font-size:1.1rem;line-height:1.5;color:var(--ink)}
+.recognize li .ico{flex:none;width:28px;height:28px;margin-top:-1px;color:var(--accent)}
+/* Herken: gesprek links, besluit rechts */
+.herken{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);grid-template-areas:"head ." "list close"}
+.herken h2{margin-bottom:28px}
+.recognize{border-top:0;display:flex;flex-direction:column;gap:14px}
+.recognize li{position:relative;border-bottom:0;padding:16px 22px;background:var(--cream);border-radius:22px 22px 22px 6px;max-width:86%;align-self:flex-start}
+.recognize li:nth-child(even){align-self:flex-end;border-radius:22px 22px 6px 22px;background:var(--soft)}
+.recognize li .ico{display:none}
+.closer{grid-area:close;align-self:end;margin:0;background:var(--accent);color:#fff6ea;border-radius:24px;padding:clamp(28px,3vw,40px)}
+.closer p{margin:0 0 6px;color:rgba(255,246,234,.92);font-size:1.05rem}
+.closer .closer-lead{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(1.8rem,2.8vw,2.4rem);line-height:1.05;letter-spacing:-.03em;color:#fff6ea;margin-bottom:14px;text-wrap:balance}
+.closer-link{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-weight:700;color:#fff6ea;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.closer-link:hover{color:var(--saffron)}
+@media(max-width:860px){.herken{grid-template-columns:1fr;grid-template-areas:"head" "list" "close"}.herken h2{margin-bottom:22px}.closer{margin-top:28px}}
+.method-line{font-size:1.15rem;color:var(--muted);margin-bottom:8px}
+.method-line strong{color:var(--accent-dark)}
+.steps{list-style:none;padding:0;margin:30px 0 0;max-width:760px;position:relative}
+.steps::before{content:"";position:absolute;left:21px;top:22px;bottom:22px;width:3px;background:var(--accent);opacity:.45}
+.steps li{display:flex;gap:20px;align-items:flex-start;position:relative;margin-bottom:22px}
+.steps .n{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--accent-dark);color:#fff;font-family:"Bricolage Grotesque",sans-serif;font-size:1.25rem;font-weight:700;box-shadow:0 0 0 6px var(--cream)}
+.steps h3{margin:6px 0 4px}
+.steps p{margin:0;color:var(--muted)}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:22px;margin-top:28px}
+.who-card{background:var(--cream);border-radius:20px;padding:22px}
+.who-card svg{width:100%;height:auto;display:block;margin-bottom:16px}
+.who-card .lvl{display:inline-block;background:var(--ink);color:#fff;font-weight:700;font-size:.82rem;padding:3px 12px;border-radius:999px;margin-bottom:10px}
+.who-card p{color:var(--muted)}
+.who-card ul{margin:0;padding-left:20px;color:var(--muted)}
+.two-pk{grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+.pkg-lead{color:var(--ink);font-weight:500}
+.photo-slot{position:relative;aspect-ratio:16/10;border-radius:16px;background:var(--soft);overflow:hidden;display:grid;place-items:center;text-align:center;color:var(--accent-darker);font-weight:700;margin-bottom:16px}
+.photo-slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.photo-slot:not(:has(img)){background:var(--cream)}
+.photo-slot:has(img){background:transparent}
+.photo-slot.tall{aspect-ratio:4/5;margin:0;align-self:start}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+@media(max-width:820px){.about{grid-template-columns:1fr}.photo-slot.tall{max-width:340px}}
+.pkg.trial{display:grid;grid-template-columns:1.7fr 1fr;gap:40px;align-items:start;margin-top:28px;outline:3px solid var(--accent)}
+.pkg.trial ul{margin:0 0 14px;flex:none}
+.pkg.trial .fine{color:var(--muted);margin:0}
+.pkg.trial{grid-template-areas:"text media" ". cta";row-gap:0}
+.pkg.trial > div:first-child{grid-area:text}
+.trial-media{grid-area:media;align-self:stretch;display:flex;flex-direction:column;text-align:center}
+.trial-media .per{margin:12px 0 14px}
+.trial-cta{grid-area:cta;text-align:center}
+.pkg.trial h3{font-size:clamp(2.1rem,2.5vw,2.2rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;margin:2px 0 .3em}
+.trial-photo{display:block;width:100%;flex:1 1 0;min-height:200px;height:0;object-fit:cover;object-position:38% 40%;border-radius:14px;margin:0;background:var(--cream)}
+.trial-cta .btn{width:100%}
+.after-trial{color:#fff6ea;margin:44px 0 0;font-size:1.4rem}
+@media(max-width:1040px){.pkg.trial{grid-template-columns:1fr;grid-template-areas:"text" "media" "cta"}.trial-photo{flex:none;height:auto;aspect-ratio:16/10;max-width:460px;margin:8px auto 0}.trial-cta{padding-top:4px}}
+.trial-cta .ar{display:none}
+@media(max-width:1040px){
+.pkg.trial{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"text text" "cta media";column-gap:0}
+.trial-photo{display:none}
+.trial-cta,.trial-media{margin-top:26px;padding-top:24px;border-top:1px solid var(--line);align-self:stretch}
+.trial-cta{text-align:left}
+.trial-cta .btn{width:auto;display:inline-flex;align-items:center;gap:10px;padding-left:30px;padding-right:30px}
+.trial-cta .ar{display:inline-block}
+.trial-media{justify-content:center;text-align:left;padding-left:20px}
+.trial-media .per{margin:0;color:var(--muted);font-size:.95rem}
+}
+@media(max-width:560px){
+.pkg.trial{grid-template-columns:1fr;grid-template-areas:"text" "cta" "media"}
+.trial-cta .btn{width:100%;justify-content:center}
+.trial-media{margin-top:0;padding-top:12px;padding-left:0;border-top:0;text-align:center}
+}
+/* Foto's van Anke: polaroid */
+.portrait,.photo-slot.tall:has(img){border-radius:3px;box-shadow:0 0 0 10px #fff,0 26px 0 10px #fff,0 30px 34px 4px rgba(43,29,21,.22);transform:rotate(-1.6deg)}
+.photo-slot.tall:has(img){transform:rotate(1.4deg);margin-bottom:40px}
+@media(max-width:820px){.photo-slot.tall{max-width:none;aspect-ratio:16/10;margin:0 10px 40px}.photo-slot.tall img{object-position:50% 58%}.photo-slot.tall:has(img){transform:rotate(.8deg)}}
+/* Overige foto's: boog bovenaan */
+.photo-slot:not(.tall):has(img),.trial-photo{border-radius:64px 10px 64px 10px}
+.topbar{background:var(--accent);color:#fff6ea;text-align:center;font-size:.95rem;padding:8px 16px;line-height:1.4}
+.topbar a{color:#fff6ea;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;margin-left:6px}
+.topbar a:hover{text-decoration-thickness:2px}
+section[id]{scroll-margin-top:110px}
+footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M5 4.5h14a2.5 2.5 0 0 1 2.5 2.5v8A2.5 2.5 0 0 1 19 17.5h-8.5L6 21v-3.5H5A2.5 2.5 0 0 1 2.5 15V7A2.5 2.5 0 0 1 5 4.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="8" cy="11" r="1.2" fill="currentColor"/><circle cx="12" cy="11" r="1.2" fill="currentColor"/><circle cx="16" cy="11" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><rect x="2.5" y="6" width="13" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 10.5l6-3.5v10l-6-3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3.6 20.4l1.2-4.1A8.6 8.6 0 1 1 8 19.3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9.1 7.9c.3-.3.8-.3 1 .1l.8 1.7c.1.3 0 .6-.2.8l-.5.5c.6 1.3 1.6 2.3 2.9 2.9l.5-.5c.2-.2.5-.3.8-.2l1.7.8c.4.2.4.7.1 1-.6.7-1.5 1-2.4.7-2.4-.8-4.3-2.7-5.1-5.1-.3-.9 0-1.8.7-2.4z" fill="currentColor"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></symbol>
+</svg>
+  <div class="topbar">Prueba una clase gratuita de 25 minutos <a href="#contact" data-interest="proefles">Reserva tu clase de prueba <svg class="ar" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Dutch with <span>Anke</span></a>
+    <nav class="nav-links" aria-label="Menú principal">
+      <a class="hide-sm" href="#lessen">Las clases</a>
+      <a class="hide-sm" href="#over-mij">Sobre Anke</a>
+      <a class="hide-sm" href="#reviews">Opiniones</a>
+      <a class="hide-sm" href="#pakketten">Paquetes</a>
+      <a class="hide-sm" href="#contact">Contacto</a>
+      <details class="lang">
+        <summary aria-label="Idioma: español"><span aria-hidden="true">ES</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="lang-menu">
+          <a href="../" hreflang="nl" lang="nl">Nederlands</a>
+          <a href="../en/" hreflang="en" lang="en">English</a>
+          <a href="./" hreflang="es" lang="es" aria-current="page">Español</a>
+        </div>
+      </details>
+      <a class="cta" data-interest="proefles" href="#contact">Clase gratis</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="m-menu" aria-label="Abrir menú"><span class="bars" aria-hidden="true"></span></button>
+    </nav>
+  </div>
+  <div class="m-menu" id="m-menu" hidden>
+    <nav aria-label="Menú móvil">
+      <a href="#lessen">Las clases</a>
+      <a href="#over-mij">Sobre Anke</a>
+      <a href="#reviews">Opiniones</a>
+      <a href="#pakketten">Paquetes</a>
+      <a href="#contact">Contacto</a>
+      <a class="m-cta" data-interest="proefles" href="#contact">Clase gratis</a>
+    </nav>
+    <div class="m-lang" role="group" aria-label="Idioma">
+      <a href="../" hreflang="nl" lang="nl">NL<span class="sr"> – Nederlands</span></a>
+      <a href="../en/" hreflang="en" lang="en">EN<span class="sr"> – English</span></a>
+      <a href="./" hreflang="es" lang="es" aria-current="page">ES<span class="sr"> – Español</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. INTRODUCTIE -->
+<section class="hero tint">
+  <div class="wrap hero-grid">
+    <div>
+      <h1><span>Aprende neerlandés hablándolo. Desde la primera clase.</span></h1>
+      <p class="hero-text hero-main">¿Ya entiendes neerlandés, pero hablarlo te sigue costando? En mis clases practicas con situaciones reales de tu vida. Así pasas de entender a hablar.</p>
+      <p class="hero-text hero-main hero-beginner">¿Eres principiante? No pasa nada. Te enseño tus primeras frases.</p>
+      <div class="cta-row">
+        <a class="btn" data-interest="proefles" href="#contact">Reserva tu clase de prueba gratis <svg class="ar" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn ghost" href="#pakketten">Ver los paquetes</a>
+      </div>
+      <div class="badges">
+        <div><span class="badge">Clase de prueba gratis de 25 min</span>
+        <span class="badge">Profesora flamenca titulada</span></div>
+        <div><span class="badge">De principiante a B2</span>
+        <span class="badge"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-zoom"/></svg>Online por Zoom</span></div>
+      </div>
+    </div>
+    <!-- Foto: ../img/anke-*.webp (320/480/640/800px breed) -->
+    <div class="portrait">
+      <span class="mono">A</span>
+      <img src="../img/anke-480.webp" srcset="../img/anke-320.webp 320w, ../img/anke-480.webp 480w, ../img/anke-640.webp 640w, ../img/anke-800.webp 800w" sizes="(max-width:820px) 320px, 380px" width="800" height="1071" alt="Anke, profesora de neerlandés" fetchpriority="high" decoding="async" onerror="this.remove()">
+    </div>
+  </div>
+</section>
+
+<!-- 2. HERKEN JE DIT? -->
+<section id="herken" class="on-white">
+  <div class="wrap herken">
+    <h2>¿Te suena?</h2>
+    <ul class="recognize">
+      <li><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg><span>Entiendes bastante neerlandés, pero hablarlo tú mismo sigue siendo difícil.</span></li>
+      <li><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg><span>Conoces la gramática, pero dudas constantemente de tus frases.</span></li>
+      <li><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg><span>En el trabajo o con amigos neerlandófonos, enseguida te pasas al inglés.</span></li>
+      <li><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg><span>Eres principiante y por fin quieres usar el neerlandés en tu día a día.</span></li>
+    </ul>
+    <div class="closer">
+      <p class="closer-lead">Entonces mis clases son para ti.</p>
+      <p>Hablamos, practicamos y, paso a paso, te atreves a decir más.</p>
+      <a class="closer-link" href="#lessen">Así son mis clases <svg class="ar" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. ZO WERKEN MIJN LESSEN -->
+<section id="lessen" class="tint">
+  <div class="wrap">
+    <h2>Así son mis clases</h2>
+    <p class="method-line">Mi método: <strong>hablar, practicar y crecer.</strong></p>
+    <ol class="steps">
+      <li><div class="n">1</div><div><h3>Hablamos desde el principio.</h3><p>Nada de horas de gramática antes de atreverte a decir una frase. Empezamos a hablar enseguida, a tu nivel.</p></div></li>
+      <li><div class="n">2</div><div><h3>Practicamos con situaciones reales.</h3><p>Conversaciones en el trabajo, en el médico, en una tienda o con amigos.</p></div></li>
+      <li><div class="n">3</div><div><h3>También aprendes por qué algo es correcto.</h3><p>Trabajamos vocabulario, verbos, gramática, pronunciación y estructura de las frases.</p></div></li>
+      <li><div class="n">4</div><div><h3>También practicas fuera de clase.</h3><p>Te llevas ejercicios para repasar en casa.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 4. OVER ANKE -->
+<section id="over-mij" class="on-white">
+  <div class="wrap about">
+    <div class="photo-slot tall" data-file="foto-over-mij.jpg"><img src="../img/foto-over-mij-480.webp" srcset="../img/foto-over-mij-320.webp 320w, ../img/foto-over-mij-480.webp 480w, ../img/foto-over-mij-640.webp 640w, ../img/foto-over-mij-800.webp 800w" sizes="(max-width:820px) 100vw, 380px" width="800" height="1063" alt="Anke" loading="lazy" decoding="async" onerror="this.remove()"></div>
+    <div>
+      <h2>Hola, soy Anke.</h2>
+      <p>Soy de Amberes y doy clases de neerlandés a expats. Como expat, no es fácil sentirse en casa en otro país. Hablar el idioma ayuda muchísimo. Mis clases tienen un solo objetivo: que te atrevas a usar el neerlandés.</p>
+      <h3 style="margin-top:1.4em">¿Quién soy fuera de clase?</h3>
+      <p>Una amante de la naturaleza: me encontrarás en la montaña o en la playa. Necesito vivir al aire libre; dentro de casa me pongo triste. Necesito gente a mi alrededor: soy una persona sociable con un lado introvertido. ¿Me propones algo? Lo más probable es que diga que sí. Me encanta probar cosas nuevas.</p>
+      <h3 style="margin-top:1.4em">Mi propio viaje con los idiomas</h3>
+      <p>Mi viaje con los idiomas empezó en una escuela nocturna, donde aprendí español. Hablar en un grupo grande me resultaba difícil. Después de dos años dejé las clases.</p>
+      <p>Viajando por México tomé clases en un grupo pequeño. Hablábamos mucho, y así gané la confianza para hablar español también fuera de clase.</p>
+      <p>Por eso en mis clases hablamos mucho. También leemos y escribimos, pero un idioma se aprende sobre todo usándolo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. REVIEWS -->
+<section id="reviews" class="tint">
+  <div class="wrap">
+    <h2>¿Qué dicen mis alumnos?</h2>
+    <p style="color:var(--muted)">Experiencias reales de mis alumnos.</p>
+
+    <figure class="rev-feature">
+      <blockquote class="rev-pull"><p>&laquo;Superar el umbral de entender mucho, pero no poder decir gran cosa.&raquo;</p></blockquote>
+      <div class="rev-body">
+        <p>Tuve años de clases en grupo de neerlandés/flamenco hasta el nivel B1, pero no me sentía segura en las conversaciones. Las clases con Anke son totalmente en flamenco, así que tengo muchas oportunidades de escuchar lengua auténtica y también tengo que usar el flamenco que ya sé. Creo que sus clases son justo lo que necesito para superar el umbral de entender mucho, pero no poder decir gran cosa, y llegar a conversar con soltura. Recomiendo a Anke a quien se haya topado con un muro con su neerlandés/flamenco y quiera dar el salto al siguiente nivel.</p>
+        <figcaption class="who"><span class="stars" role="img" aria-label="5 de 5 estrellas"></span>Angela · octubre de 2025</figcaption>
+      </div>
+    </figure>
+    <div class="rev-grid">
+      <figure class="review">
+        <p>Doy clases de neerlandés con Anke para mejorar mi expresión oral y estoy muy contenta con la experiencia. Es tranquila, paciente y crea un ambiente cómodo en el que hablar resulta natural. Sus explicaciones son siempre claras y útiles, y adapta las clases a mis necesidades.</p>
+        <figcaption class="who"><span class="stars" role="img" aria-label="5 de 5 estrellas"></span>Foteini · diciembre de 2025</figcaption>
+      </figure>
+      <figure class="review">
+        <p>Tengo clase con Anke 2 o 3 veces por semana para prepararme para mi examen B2 y ya noto un gran progreso. Es paciente, muy agradable y adapta las sesiones a lo que necesitas en cada momento. La recomiendo x1000 :)</p>
+        <figcaption class="who"><span class="stars" role="img" aria-label="5 de 5 estrellas"></span>Daphna · diciembre de 2025</figcaption>
+      </figure>
+      <figure class="review">
+        <p>Anke ha sido una profesora paciente y servicial mientras empiezo desde cero aprendiendo lo básico. Ha adaptado las clases a mi ritmo y se centra en ganar confianza al hablar y escribir, no solo en memorizar palabras. Aunque todavía soy principiante, me habla en neerlandés, lo que poco a poco me entrena el oído. He visto mucho progreso en los meses que llevamos y me da confianza para alcanzar algún día mi objetivo: poder conversar con mi familia belga.</p>
+        <figcaption class="who"><span class="stars" role="img" aria-label="5 de 5 estrellas"></span>Joshua · octubre de 2026</figcaption>
+      </figure>
+      <figure class="review">
+        <p>¡Es una profesora excelente! Muy profesional y paciente, siempre lo explica todo con claridad. Las clases están bien organizadas y adaptadas a mi nivel y mis objetivos. Gracias a ella, cada vez me siento más segura hablando neerlandés. ¡La recomiendo muchísimo!</p>
+        <figcaption class="who"><span class="stars" role="img" aria-label="5 de 5 estrellas"></span>Cyntia · abril de 2025</figcaption>
+      </figure>
+      <figure class="review">
+        <p>¡Anke es una profe estupenda! Ofrece una gran mezcla de teoría y práctica, con énfasis en hablar, y sus clases están muy centradas en el alumno. ¡Ha sido un placer aprender neerlandés con Anke!</p>
+        <figcaption class="who"><span class="stars" role="img" aria-label="5 de 5 estrellas"></span>Debora · marzo de 2026</figcaption>
+      </figure>
+    </div>
+    <p class="rev-note" style="margin:24px 0 0 25px;color:var(--muted);font-size:.85rem">Algunas opiniones se han traducido del neerlandés o del inglés.</p>
+  </div>
+</section>
+
+<!-- 6. VOOR WIE: lessen op jouw niveau -->
+<section id="voor-wie" class="on-white">
+  <div class="wrap">
+    <h2>Clases a tu nivel</h2>
+    <div class="who">
+      <article class="who-card">
+        <div class="photo-slot" data-file="foto-gevorderd.jpg"><img src="../img/foto-gevorderd-640.webp" srcset="../img/foto-gevorderd-400.webp 400w, ../img/foto-gevorderd-640.webp 640w, ../img/foto-gevorderd-900.webp 900w, ../img/foto-gevorderd-1200.webp 1200w" sizes="(max-width:660px) calc(100vw - 84px), (max-width:1040px) calc(50vw - 75px), 445px" width="1200" height="670" alt="Clases para quien ya sabe neerlandés (A2–B2)" loading="lazy" decoding="async" onerror="this.remove()"></div>
+        <span class="lvl">A2–B2</span>
+        <h3>Ya sé neerlandés</h3>
+        <p>Ya entiendes mucho, pero quieres hablar con más fluidez, espontaneidad y corrección.</p>
+        <ul>
+          <li>Conversaciones sobre temas que te interesan</li>
+          <li>Más práctica en lo que te cuesta</li>
+          <li>Ampliar tu vocabulario</li>
+        </ul>
+      </article>
+      <article class="who-card">
+        <div class="photo-slot" data-file="foto-beginner.jpg"><img src="../img/foto-beginner-640.webp" srcset="../img/foto-beginner-400.webp 400w, ../img/foto-beginner-640.webp 640w, ../img/foto-beginner-900.webp 900w, ../img/foto-beginner-1200.webp 1200w" sizes="(max-width:660px) calc(100vw - 84px), (max-width:1040px) calc(50vw - 75px), 445px" width="1200" height="805" alt="Clases para principiantes (A0–A1)" loading="lazy" decoding="async" onerror="this.remove()"></div>
+        <span class="lvl">A0–A1</span>
+        <h3>Soy principiante</h3>
+        <p>Aprendes tus primeras palabras y frases. Practicamos conversaciones sencillas y construimos tu base con calma.</p>
+        <ul>
+          <li>Cuaderno de trabajo para principiantes absolutos</li>
+          <li>Explicaciones en neerlandés, con lenguaje sencillo</li>
+          <li>Trabajar esas primeras frases y conversaciones básicas</li>
+        </ul>
+      </article>
+    </div>
+      </div>
+</section>
+
+<!-- 7. PAKKETTEN: eerst de gratis proefles, dan de betaalde pakketten -->
+<section id="pakketten" class="band">
+  <div class="wrap">
+    <h2>Empieza con una clase de prueba <span class="hl-saffron">gratis</span></h2>
+    <p class="sub with-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-zoom"/></svg>Todas las clases son online por Zoom.</p>
+
+    <article class="pkg trial" id="proefles">
+      <div>
+        <span class="tag">Sin compromiso</span>
+        <h3>Clase de prueba gratis</h3>
+        <p class="pkg-lead">¡Descubre lo divertido que puede ser hablar neerlandés!</p>
+        <p style="margin:0 0 6px"><strong>En la clase de prueba:</strong></p>
+        <ul>
+          <li>Nos conocemos con calma.</li>
+          <li>Descubro tu nivel y tus objetivos.</li>
+          <li>Ya tenemos una primera conversación en neerlandés.</li>
+          <li>Te doy consejos sobre cómo seguir.</li>
+        </ul>
+        <p class="fine">No hace falta que hables un neerlandés perfecto. ¡Para eso están las clases!</p>
+      </div>
+      <div class="trial-media">
+        <!-- TIJDELIJKE stockfoto (Unsplash). Vervang door een foto van Anke achter haar Zoomscherm, zelfde bestandsnamen. -->
+        <img class="trial-photo" src="../img/proefles-tijdelijk-800.webp" srcset="../img/proefles-tijdelijk-480.webp 480w, ../img/proefles-tijdelijk-800.webp 800w, ../img/proefles-tijdelijk-1200.webp 1200w" sizes="(max-width:720px) 90vw, 380px" width="800" height="450" alt="Profesora sonriendo a su portátil durante una clase online" loading="lazy" decoding="async">
+        <div class="per">1 clase · 25 min · por Zoom</div>
+      </div>
+      <div class="trial-cta">
+        <a class="btn" data-interest="proefles" href="#contact">Reserva tu clase de prueba gratis <svg class="ar" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </article>
+
+    <h3 class="after-trial">Después eliges un paquete</h3>
+    <div class="packages two-pk">
+      <article class="pkg featured">
+        <span class="tag">Para empezar</span>
+        <h3>Paquete inicial</h3>
+        <div class="price">175 €</div>
+        <div class="per">5 clases individuales de 50 minutos (35 € por clase)</div>
+        <p class="pkg-lead">Ideal para empezar con el neerlandés y sentar una buena base.</p>
+        <ul>
+          <li>Clases de conversación personalizadas</li>
+          <li>Ejercicios a tu nivel</li>
+          <li>Cuaderno de trabajo o documento digital de clase</li>
+          <li>Feedback concreto sobre tu neerlandés</li>
+        </ul>
+        <a class="btn" data-interest="start" href="#contact">Elegir el Paquete inicial</a>
+      </article>
+
+      <article class="pkg">
+        <h3>Paquete progreso</h3>
+        <div class="price">330 €</div>
+        <div class="per">10 clases individuales de 50 minutos (33 € por clase)</div>
+        <p class="pkg-lead">Para quien quiere practicar con regularidad y notar el progreso.</p>
+        <ul>
+          <li>Todo lo del Paquete inicial</li>
+          <li>Más tiempo para desarrollar tu expresión oral</li>
+          <li>Espacio para corregir errores recurrentes</li>
+          <li>Acompañamiento y seguimiento constantes</li>
+        </ul>
+        <a class="btn" data-interest="vooruit" href="#contact">Elegir el Paquete progreso</a>
+      </article>
+    </div>
+    <p class="sub" style="margin-top:22px">Solo pagas después de la clase de prueba, por transferencia bancaria.</p>
+  </div>
+</section>
+
+<!-- 8. VEELGESTELDE VRAGEN -->
+<section id="faq" class="on-white">
+  <div class="wrap" style="max-width:760px">
+    <h2>Bueno saber</h2>
+    <details>
+      <summary>¿Necesito saber algo de neerlandés?</summary>
+      <p>No. Doy clase a principiantes absolutos y a personas que ya tienen una base. La clase es en neerlandés, con lenguaje sencillo. Si no entiendes algo, primero te lo explico de otra manera y solo después en inglés.</p>
+    </details>
+    <details>
+      <summary>¿Cómo funcionan las clases?</summary>
+      <p>Las clases son individuales, por Zoom, y duran 50 minutos. Solo necesitas un ordenador o una tablet con cámara.</p>
+    </details>
+    <details>
+      <summary>¿Cómo reservo mis clases?</summary>
+      <p>Mándame un mensaje por WhatsApp. Te respondo en menos de 24 horas con un enlace a mi agenda. Allí reservas tú mismo tus clases, para que encajen en tu horario.</p>
+    </details>
+    <details>
+      <summary>¿Cómo y cuándo pago?</summary>
+      <p>Solo después de la clase de prueba gratis, cuando eliges un paquete. Pagas por transferencia bancaria.</p>
+    </details>
+    <details>
+      <summary>¿Cuánto tiempo es válido un paquete?</summary>
+      <p>Un paquete es válido durante 4 meses a partir de tu primera clase.</p>
+    </details>
+    <details>
+      <summary>¿Y si tengo que cambiar o cancelar una clase?</summary>
+      <ul class="rules">
+        <li>Con más de 24 horas de antelación: gratis.</li>
+        <li>Entre 12 y 24 horas: pagas la mitad de la clase.</li>
+        <li>Con menos de 12 horas: pagas la clase completa.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<!-- 9. CONTACT -->
+<section id="contact" class="tint">
+  <div class="wrap two contact-grid">
+    <div>
+      <h2>Hablemos</h2>
+      <p style="color:var(--muted)">Rellena lo que buscas y tendrás un mensaje de WhatsApp listo para enviar. Te respondo en menos de 24 horas con un enlace a mi agenda.</p>
+      <ul class="direct">
+        <li><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp: <a href="https://wa.me/34722764967" target="_blank" rel="noopener" class="tel"><strong>+34 722 764 967</strong></a></span></li>
+        <li><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-ig"/></svg><span>Instagram: <a href="https://www.instagram.com/dutchwithanke/" target="_blank" rel="noopener"><strong>@dutchwithanke</strong></a></span></li>
+      </ul>
+    </div>
+
+    <form id="waForm" novalidate>
+      <label for="name">Tu nombre</label>
+      <input id="name" type="text" autocomplete="given-name" maxlength="60" required aria-describedby="nameError">
+      <p class="field-error" id="nameError"></p>
+
+      <label for="interest">¿Qué te interesa?</label>
+      <select id="interest">
+        <option value="proefles">Una clase de prueba gratis</option>
+        <option value="start">El Paquete inicial</option>
+        <option value="vooruit">El Paquete progreso</option>
+        <option value="vraag">Tengo una pregunta</option>
+      </select>
+
+      <label for="level">Tu nivel de neerlandés</label>
+      <select id="level" required aria-describedby="levelError">
+        <option value="" selected disabled>Elige tu nivel</option>
+        <option value="begin">Estoy empezando (A0–A1)</option>
+        <option value="begrijp">Entiendo mucho, pero hablar me cuesta (A2–B1)</option>
+        <option value="goed">Ya hablo bastante bien (B1–B2)</option>
+        <option value="onzeker">No lo sé</option>
+      </select>
+      <p class="field-error" id="levelError"></p>
+
+      <fieldset>
+        <legend>¿Qué días te vienen bien? (opcional)</legend>
+        <div class="chips">
+          <label><input type="checkbox" name="dag" value="lunes"><span>Lun</span></label>
+          <label><input type="checkbox" name="dag" value="martes"><span>Mar</span></label>
+          <label><input type="checkbox" name="dag" value="miércoles"><span>Mié</span></label>
+          <label><input type="checkbox" name="dag" value="jueves"><span>Jue</span></label>
+          <label><input type="checkbox" name="dag" value="viernes"><span>Vie</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>¿En qué momento del día? (opcional)</legend>
+        <div class="chips">
+          <label><input type="checkbox" name="dagdeel" value="mañana"><span>Mañana</span></label>
+          <label><input type="checkbox" name="dagdeel" value="tarde"><span>Tarde</span></label>
+          <label><input type="checkbox" name="dagdeel" value="noche"><span>Noche</span></label>
+        </div>
+      </fieldset>
+
+      <label for="extra" id="extraLabel">¿Algo más? (opcional)</label>
+      <textarea id="extra" style="min-height:80px" maxlength="1000" aria-describedby="extraError"></textarea>
+      <p class="field-error" id="extraError"></p>
+
+      <p class="preview-label">Así queda tu mensaje:</p>
+      <p class="preview" id="preview">Hola Anke, me interesa una clase de prueba gratis.</p>
+
+      <a class="btn wa-btn" id="waBtn" href="https://wa.me/34722764967?text=Hola%20Anke%2C%20me%20interesa%20una%20clase%20de%20prueba%20gratis." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>Enviar por WhatsApp</a>
+      <p class="form-error" id="waError" role="alert"></p>
+      <p class="wa-note"><strong>Gratis y sin compromiso.</strong> Se abre WhatsApp con tu mensaje ya escrito. Solo tienes que enviarlo.</p>
+      <div class="wa-after" id="waAfter" hidden>
+        <p><strong>¿No se abrió WhatsApp?</strong> Envía tú mismo el mensaje a <a href="https://wa.me/34722764967" target="_blank" rel="noopener" class="tel">+34 722 764 967</a>, o por <a href="https://www.instagram.com/dutchwithanke/" target="_blank" rel="noopener">Instagram</a>.</p>
+        <button type="button" class="copy-btn" id="copyBtn">Copiar tu mensaje</button>
+        <span class="copy-status" id="copyStatus" role="status"></span>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="yr"></span> Dutch with Anke</div>
+    <div class="foot-links"><a href="https://wa.me/34722764967" target="_blank" rel="noopener" class="tel"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>WhatsApp +34 722 764 967</a><a href="https://www.instagram.com/dutchwithanke/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-ig"/></svg>Instagram</a></div>
+  </div>
+</footer>
+
+
+<script>
+/* Vragen: vloeiend open- en dichtklappen (zonder JS of bij "minder beweging" klapt het gewoon open) */
+(function(){
+  var rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (!('animate' in document.body)) return;
+  Array.prototype.forEach.call(document.querySelectorAll('#faq details'), function(d){
+    var s = d.querySelector('summary'), anim = null, closing = false;
+    s.addEventListener('click', function(e){
+      if (rm && rm.matches) return;
+      e.preventDefault();
+      var startH = d.offsetHeight;            /* huidige (eventueel halverwege) hoogte */
+      var opening = !d.open || closing;
+      if (anim) { anim.cancel(); anim = null; }
+      var endH;
+      if (opening) { d.open = true; endH = d.offsetHeight; }
+      else { d.open = false; endH = d.offsetHeight; d.open = true; }
+      closing = !opening;
+      d.style.overflow = 'hidden';
+      anim = d.animate({ height: [startH + 'px', endH + 'px'] },
+                       { duration: opening ? 320 : 240, easing: 'cubic-bezier(.2,.8,.2,1)' });
+      var a = d.querySelectorAll(':scope > :not(summary)');
+      if (opening) Array.prototype.forEach.call(a, function(el){
+        el.animate({ opacity: [0, 1], transform: ['translateY(-4px)', 'none'] }, { duration: 320, easing: 'ease-out' });
+      });
+      anim.onfinish = function(){
+        if (closing) d.open = false;
+        closing = false; anim = null; d.style.overflow = '';
+      };
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var btn=document.querySelector('.menu-btn'),menu=document.getElementById('m-menu');
+  if(!btn||!menu)return;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)'),anim=null;
+  function set(open){
+    var isOpen=btn.getAttribute('aria-expanded')==='true';
+    if(open===isOpen)return;
+    btn.setAttribute('aria-expanded',String(open));
+    btn.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');
+    var from=menu.hidden?0:menu.getBoundingClientRect().height;
+    if(anim){anim.cancel();anim=null}
+    menu.hidden=false;
+    var to=open?menu.scrollHeight:0;
+    if(reduce.matches||!menu.animate){menu.hidden=!open;return}
+    anim=menu.animate(
+      [{height:from+'px',opacity:open?(from?1:0):1},{height:to+'px',opacity:open?1:0}],
+      {duration:open?320:240,easing:'cubic-bezier(.2,.7,.2,1)'}
+    );
+    anim.onfinish=function(){anim=null;if(!open)menu.hidden=true};
+  }
+  btn.addEventListener('click',function(){set(btn.getAttribute('aria-expanded')!=='true')});
+  menu.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&btn.getAttribute('aria-expanded')==='true'){set(false);btn.focus()}});
+  document.addEventListener('click',function(e){if(btn.getAttribute('aria-expanded')==='true'&&!e.target.closest('header'))set(false)});
+  window.matchMedia('(min-width:901px)').addEventListener('change',function(m){if(m.matches)set(false)});
+})();
+</script>
+<script>
+// Hero-titel op gsm: splits de kop in regels, elke regel een eigen terracotta label (kriskras gedraaid).
+(function(){
+  var h1=document.querySelector('.hero h1');
+  if(!h1)return;
+  var text=h1.textContent.replace(/\s+/g,' ').trim();
+  var mq=window.matchMedia('(max-width:640px)');
+  var lastW=0,raf=0;
+  function plain(){h1.classList.remove('is-split');h1.innerHTML='<span>'+text+'</span>'}
+  function split(){
+    var words=text.split(' ');
+    h1.classList.add('is-measuring');
+    h1.innerHTML=words.map(function(w){return '<span class="w">'+w+'</span>'}).join(' ');
+    var lines=[],top=null;
+    Array.prototype.forEach.call(h1.querySelectorAll('.w'),function(el){
+      var t=el.offsetTop;
+      if(top===null||Math.abs(t-top)>2){lines.push([]);top=t}
+      lines[lines.length-1].push(el.textContent);
+    });
+    h1.classList.remove('is-measuring');
+    h1.classList.add('is-split');
+    h1.innerHTML=lines.map(function(l,i){return '<span class="ln" style="z-index:'+(lines.length-i)+'">'+l.join(' ')+' </span>'}).join('');
+  }
+  function update(){
+    raf=0;
+    var w=h1.parentNode.clientWidth;
+    if(!mq.matches){if(h1.classList.contains('is-split'))plain();lastW=0;return}
+    if(w===lastW&&h1.classList.contains('is-split'))return;
+    lastW=w;split();
+  }
+  function schedule(){if(!raf)raf=requestAnimationFrame(update)}
+  window.addEventListener('resize',schedule);
+  if(mq.addEventListener)mq.addEventListener('change',schedule);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){lastW=0;schedule()});
+  update();
+})();
+</script>
+<script>
+(function(){
+  var d=document.querySelector('details.lang');if(!d)return;
+  document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}});
+})();
+</script>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script>
+(function(){
+  // Vul hier je WhatsApp-nummer in, in internationaal formaat, ZONDER +, spaties of 00.
+  // Voorbeeld voor 0471 23 45 67 in België: "32471234567"
+  var WHATSAPP_NUMBER = "34722764967";
+
+  var $ = function(id){ return document.getElementById(id); };
+  var btn = $('waBtn'), err = $('waError'), prev = $('preview');
+
+  function lijst(a){
+    if (a.length < 2) return a.join('');
+    return a.slice(0, -1).join(', ') + ' y ' + a[a.length - 1];
+  }
+
+  function build(){
+    var name = $('name').value.trim();
+    var intro = {
+      proefles: 'me interesa una clase de prueba gratis.',
+      start: 'me interesa el Paquete inicial y me gustaría programar una primera clase.',
+      vooruit: 'me interesa el Paquete progreso y me gustaría programar una primera clase.',
+      vraag: 'tengo una pregunta sobre las clases.'
+    }[$('interest').value] || 'me interesa una clase de prueba gratis.';
+    var level = {
+      begin: 'Estoy empezando con el neerlandés.',
+      begrijp: 'Ya entiendo bastante neerlandés, pero hablar todavía me cuesta.',
+      goed: 'Ya hablo neerlandés bastante bien y quiero hablar con más fluidez y corrección.',
+      onzeker: 'Todavía no sé bien cuál es mi nivel.'
+    }[$('level').value] || '';
+    var days = Array.prototype.map.call(
+      document.querySelectorAll('input[name="dag"]:checked'),
+      function(c){ return c.value; }
+    );
+    var parts = Array.prototype.map.call(
+      document.querySelectorAll('input[name="dagdeel"]:checked'),
+      function(c){ return c.value; }
+    );
+    var part = parts.length ? lijst(parts.map(function(x){ return 'por la ' + x; })) : '';
+    var avail = '';
+    if (days.length) avail = 'Estoy disponible el ' + lijst(days) + (part ? ' ' + part : '') + '.';
+    else if (part) avail = 'Estoy disponible ' + part + '.';
+    var extra = $('extra').value.trim();
+
+    return 'Hola Anke, ' + intro + (level ? ' ' + level : '') + (avail ? ' ' + avail : '') +
+           (extra ? '\n\n' + extra : '') +
+           '\n\nUn saludo,\n' + (name || '[tu nombre]');
+  }
+
+  function setError(field, text){
+    var el = $(field + 'Error');
+    el.textContent = text;
+    if (text) $(field).setAttribute('aria-invalid', 'true');
+    else $(field).removeAttribute('aria-invalid');
+  }
+
+  // Een fout verdwijnt zodra het veld in orde is; nieuwe fouten verschijnen pas bij het versturen.
+  function recheck(){
+    if ($('name').value.trim()) setError('name', '');
+    if ($('level').value) setError('level', '');
+    if ($('interest').value !== 'vraag' || $('extra').value.trim()) setError('extra', '');
+    $('extraLabel').textContent = $('interest').value === 'vraag' ? 'Tu pregunta' : '¿Algo más? (opcional)';
+  }
+
+  function update(){
+    var msg = build();
+    prev.textContent = msg;
+    btn.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(msg);
+    err.textContent = '';
+    recheck();
+  }
+
+  btn.addEventListener('click', function(e){
+    var first = null;
+    if (!$('name').value.trim()){ setError('name', 'Escribe tu nombre.'); first = first || 'name'; }
+    if (!$('level').value){ setError('level', 'Elige tu nivel. ¿No estás seguro? Elige "No lo sé".'); first = first || 'level'; }
+    if ($('interest').value === 'vraag' && !$('extra').value.trim()){ setError('extra', 'Escribe aquí tu pregunta.'); first = first || 'extra'; }
+    if (first){
+      e.preventDefault();
+      $(first).focus();
+      return;
+    }
+    if (!/^\d{8,15}$/.test(WHATSAPP_NUMBER)){
+      e.preventDefault();
+      err.textContent = 'El número de WhatsApp aún no está configurado en la web.';
+      return;
+    }
+    // WhatsApp opent in een nieuw tabblad of in de app; toon een uitweg voor wie terugkomt.
+    $('waAfter').hidden = false;
+  });
+
+  $('copyBtn').addEventListener('click', function(){
+    var msg = build(), status = $('copyStatus');
+    function done(ok){ status.textContent = ok ? '¡Copiado!' : 'No se pudo copiar. Selecciona el mensaje de arriba.'; }
+    if (navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(msg).then(function(){ done(true); }, function(){ done(false); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = msg; ta.setAttribute('readonly', ''); ta.style.position = 'absolute'; ta.style.left = '-9999px';
+      document.body.appendChild(ta); ta.select();
+      try { done(document.execCommand('copy')); } catch (x) { done(false); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  $('waForm').addEventListener('input', update);
+  $('waForm').addEventListener('change', update);
+  $('waForm').addEventListener('submit', function(e){ e.preventDefault(); btn.click(); });
+
+  // Pakketknoppen kiezen vooraf de juiste optie
+  Array.prototype.forEach.call(document.querySelectorAll('[data-interest]'), function(a){
+    a.addEventListener('click', function(){ $('interest').value = a.getAttribute('data-interest'); update(); });
+  });
+
+  update();
+})();
+</script>
+
+</body>
+</html>

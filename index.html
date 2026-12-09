@@ -85,6 +85,27 @@ header a:focus-visible{outline-color:#fff6ea}
 @media(prefers-reduced-motion:reduce){.menu-btn .bars::before,.menu-btn .bars::after{transition:none}}
 @media(max-width:900px){.nav-links a.hide-sm{display:none}.menu-btn{display:inline-flex}.nav-links{gap:12px}}
 @media(min-width:901px){.m-menu{display:none}}
+/* Taalkeuze */
+.lang{position:relative}
+details.lang{background:none;border:0;border-radius:0;padding:0;margin:0}
+.lang summary::after{content:none}
+.lang summary{display:flex;align-items:center;gap:5px;min-height:36px;padding:0 10px 0 14px;list-style:none;cursor:pointer;color:#fff6ea;font-weight:700;font-size:.9rem;letter-spacing:.04em;border:1px solid rgba(255,246,234,.35);border-radius:999px;background:rgba(255,246,234,.08);transition:background .2s,border-color .2s}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary:hover,.lang[open] summary{background:rgba(255,246,234,.16);border-color:rgba(255,246,234,.6)}
+.lang summary:focus-visible{outline:2px solid #fff6ea;outline-offset:2px}
+.lang .chev{width:14px;height:14px;transition:transform .2s}
+.lang[open] .chev{transform:rotate(180deg)}
+.lang-menu{position:absolute;right:-6px;top:calc(100% + 6px);z-index:20;min-width:160px;padding:6px;background:var(--paper);border-radius:12px;box-shadow:0 14px 34px rgba(43,29,21,.28)}
+.nav-links .lang-menu a{display:block;padding:10px 14px;border-radius:8px;color:var(--ink);font-weight:600}
+.nav-links .lang-menu a:hover{background:var(--cream);color:var(--ink)}
+.nav-links .lang-menu a[aria-current]{color:var(--accent)}
+.nav-links .lang-menu a[aria-current]::after{content:"✓";margin-left:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.m-lang{display:flex;gap:8px;padding:0 20px 22px;max-width:1040px;margin:0 auto}
+.m-menu .m-lang a{display:inline-flex;align-items:center;justify-content:center;min-width:56px;min-height:44px;padding:0 14px;border:1px solid rgba(255,246,234,.25);border-radius:999px;font-family:"Hanken Grotesk",sans-serif;font-size:.95rem;font-weight:700;letter-spacing:.04em;color:#cdbfae}
+.m-menu .m-lang a:hover{color:#fff6ea;border-color:#fff6ea}
+.m-menu .m-lang a[aria-current]{background:#fff6ea;border-color:#fff6ea;color:var(--brown)}
+@media(max-width:900px){.nav-links .lang{display:none}}
 .btn{display:inline-block;background:var(--saffron);color:var(--ink);font-weight:700;text-decoration:none;padding:14px 26px;border-radius:999px;border:0;font-size:1rem;cursor:pointer;transition:background .15s,transform .15s;text-align:center}
 .btn:hover{background:var(--saffron-hover);transform:translateY(-1px)}
 .btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
@@ -294,6 +315,14 @@ footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-s
       <a class="hide-sm" href="#reviews">Reviews</a>
       <a class="hide-sm" href="#pakketten">Pakketten</a>
       <a class="hide-sm" href="#contact">Contact</a>
+      <details class="lang">
+        <summary aria-label="Taal: Nederlands"><span aria-hidden="true">NL</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="lang-menu">
+          <a href="./" hreflang="nl" lang="nl" aria-current="page">Nederlands</a>
+          <a href="en/" hreflang="en" lang="en">English</a>
+          <a href="es/" hreflang="es" lang="es">Español</a>
+        </div>
+      </details>
       <a class="cta" data-interest="proefles" href="#contact">Gratis proefles</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="m-menu" aria-label="Menu openen"><span class="bars" aria-hidden="true"></span></button>
     </nav>
@@ -307,6 +336,11 @@ footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-s
       <a href="#contact">Contact</a>
       <a class="m-cta" data-interest="proefles" href="#contact">Gratis proefles</a>
     </nav>
+    <div class="m-lang" role="group" aria-label="Taal">
+      <a href="./" hreflang="nl" lang="nl" aria-current="page">NL<span class="sr"> – Nederlands</span></a>
+      <a href="en/" hreflang="en" lang="en">EN<span class="sr"> – English</span></a>
+      <a href="es/" hreflang="es" lang="es">ES<span class="sr"> – Español</span></a>
+    </div>
   </div>
 </header>
 
@@ -736,6 +770,13 @@ footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   if(mq.addEventListener)mq.addEventListener('change',schedule);
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){lastW=0;schedule()});
   update();
+})();
+</script>
+<script>
+(function(){
+  var d=document.querySelector('details.lang');if(!d)return;
+  document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}});
 })();
 </script>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
